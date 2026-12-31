@@ -1,0 +1,220 @@
+match_id,season,day,match_number,venue,city,team1,team2,toss_winner,toss_decision,winner,win_by_runs,win_by_wickets,result,player_of_match
+1422119,2024,2024-03-22,1,MA Chidambaram Stadium,Chennai,Royal Challengers Bengaluru,Chennai Super Kings,Royal Challengers Bengaluru,bat,Chennai Super Kings,,6,win,Mustafizur Rahman
+1422120,2024,2024-03-23,2,"Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",Mohali,Delhi Capitals,Punjab Kings,Punjab Kings,field,Punjab Kings,,4,win,SM Curran
+1422121,2024,2024-03-23,3,"Eden Gardens, Kolkata",Kolkata,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Kolkata Knight Riders,4,,win,AD Russell
+1422122,2024,2024-03-24,4,"Sawai Mansingh Stadium, Jaipur",Jaipur,Rajasthan Royals,Lucknow Super Giants,Rajasthan Royals,bat,Rajasthan Royals,20,,win,SV Samson
+1422123,2024,2024-03-24,5,"Narendra Modi Stadium, Ahmedabad",Ahmedabad,Gujarat Titans,Mumbai Indians,Mumbai Indians,field,Gujarat Titans,6,,win,B Sai Sudharsan
+1422124,2024,2024-03-25,6,"M Chinnaswamy Stadium, Bengaluru",Bengaluru,Punjab Kings,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,Royal Challengers Bengaluru,,4,win,V Kohli
+1422125,2024,2024-03-26,7,MA Chidambaram Stadium,Chennai,Chennai Super Kings,Gujarat Titans,Gujarat Titans,field,Chennai Super Kings,63,,win,S Dube
+1422126,2024,2024-03-27,8,"Rajiv Gandhi International Stadium, Uppal",Hyderabad,Sunrisers Hyderabad,Mumbai Indians,Mumbai Indians,field,Sunrisers Hyderabad,31,,win,Abhishek Sharma
+1422127,2024,2024-03-28,9,"Sawai Mansingh Stadium, Jaipur",Jaipur,Rajasthan Royals,Delhi Capitals,Delhi Capitals,field,Rajasthan Royals,12,,win,R Parag
+1422128,2024,2024-03-29,10,"M Chinnaswamy Stadium, Bengaluru",Bengaluru,Royal Challengers Bengaluru,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,,7,win,SP Narine
+1422129,2024,2024-03-30,11,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Lucknow,Lucknow Super Giants,Punjab Kings,Lucknow Super Giants,bat,Lucknow Super Giants,21,,win,MP Yadav
+1422130,2024,2024-03-31,12,"Narendra Modi Stadium, Ahmedabad",Ahmedabad,Sunrisers Hyderabad,Gujarat Titans,Sunrisers Hyderabad,bat,Gujarat Titans,,7,win,MM Sharma
+1422131,2024,2024-03-31,13,"Andhra Cricket Association-Visakhapatnam District Cricket Association Stadium, Visakhapatnam",Visakhapatnam,Delhi Capitals,Chennai Super Kings,Delhi Capitals,bat,Delhi Capitals,20,,win,KK Ahmed
+1422132,2024,2024-04-01,14,"Wankhede Stadium, Mumbai",Mumbai,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,,6,win,TA Boult
+1422133,2024,2024-04-02,15,"M Chinnaswamy Stadium, Bengaluru",Bengaluru,Lucknow Super Giants,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,Lucknow Super Giants,28,,win,MP Yadav
+1422134,2024,2024-04-03,16,"Andhra Cricket Association-Visakhapatnam District Cricket Association Stadium, Visakhapatnam",Visakhapatnam,Kolkata Knight Riders,Delhi Capitals,Kolkata Knight Riders,bat,Kolkata Knight Riders,106,,win,SP Narine
+1422135,2024,2024-04-04,17,"Narendra Modi Stadium, Ahmedabad",Ahmedabad,Gujarat Titans,Punjab Kings,Punjab Kings,field,Punjab Kings,,3,win,Shashank Singh
+1422136,2024,2024-04-05,18,"Rajiv Gandhi International Stadium, Uppal",Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Sunrisers Hyderabad,,6,win,Abhishek Sharma
+1422137,2024,2024-04-06,19,"Sawai Mansingh Stadium, Jaipur",Jaipur,Royal Challengers Bengaluru,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,,6,win,JC Buttler
+1422138,2024,2024-04-07,20,"Wankhede Stadium, Mumbai",Mumbai,Mumbai Indians,Delhi Capitals,Delhi Capitals,field,Mumbai Indians,29,,win,R Shepherd
+1422139,2024,2024-04-07,21,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Lucknow,Lucknow Super Giants,Gujarat Titans,Lucknow Super Giants,bat,Lucknow Super Giants,33,,win,Yash Thakur
+1426260,2024,2024-04-08,22,MA Chidambaram Stadium,Chennai,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,field,Chennai Super Kings,,7,win,RA Jadeja
+1426261,2024,2024-04-09,23,"Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",Mohali,Sunrisers Hyderabad,Punjab Kings,Punjab Kings,field,Sunrisers Hyderabad,2,,win,Nithish Kumar Reddy
+1426262,2024,2024-04-10,24,"Sawai Mansingh Stadium, Jaipur",Jaipur,Rajasthan Royals,Gujarat Titans,Gujarat Titans,field,Gujarat Titans,,3,win,Rashid Khan
+1426263,2024,2024-04-11,25,"Wankhede Stadium, Mumbai",Mumbai,Royal Challengers Bengaluru,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,,7,win,JJ Bumrah
+1426264,2024,2024-04-12,26,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Lucknow,Lucknow Super Giants,Delhi Capitals,Lucknow Super Giants,bat,Delhi Capitals,,6,win,Kuldeep Yadav
+1426265,2024,2024-04-13,27,"Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",Mohali,Punjab Kings,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,,3,win,SO Hetmyer
+1426266,2024,2024-04-14,28,"Eden Gardens, Kolkata",Kolkata,Lucknow Super Giants,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,,8,win,PD Salt
+1426267,2024,2024-04-14,29,"Wankhede Stadium, Mumbai",Mumbai,Chennai Super Kings,Mumbai Indians,Mumbai Indians,field,Chennai Super Kings,20,,win,M Pathirana
+1426268,2024,2024-04-15,30,"M Chinnaswamy Stadium, Bengaluru",Bengaluru,Sunrisers Hyderabad,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,Sunrisers Hyderabad,25,,win,TM Head
+1426269,2024,2024-04-16,31,"Eden Gardens, Kolkata",Kolkata,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,,2,win,JC Buttler
+1426270,2024,2024-04-17,32,"Narendra Modi Stadium, Ahmedabad",Ahmedabad,Gujarat Titans,Delhi Capitals,Delhi Capitals,field,Delhi Capitals,,6,win,RR Pant
+1426271,2024,2024-04-18,33,"Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",Mohali,Mumbai Indians,Punjab Kings,Punjab Kings,field,Mumbai Indians,9,,win,JJ Bumrah
+1426272,2024,2024-04-19,34,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Lucknow,Chennai Super Kings,Lucknow Super Giants,Lucknow Super Giants,field,Lucknow Super Giants,,8,win,KL Rahul
+1426273,2024,2024-04-20,35,Arun Jaitley Stadium,Delhi,Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,field,Sunrisers Hyderabad,67,,win,TM Head
+1426274,2024,2024-04-21,36,"Eden Gardens, Kolkata",Kolkata,Kolkata Knight Riders,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,Kolkata Knight Riders,1,,win,AD Russell
+1426275,2024,2024-04-21,37,"Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",Mohali,Punjab Kings,Gujarat Titans,Punjab Kings,bat,Gujarat Titans,,3,win,R Sai Kishore
+1426276,2024,2024-04-22,38,"Sawai Mansingh Stadium, Jaipur",Jaipur,Mumbai Indians,Rajasthan Royals,Mumbai Indians,bat,Rajasthan Royals,,9,win,Sandeep Sharma
+1426277,2024,2024-04-23,39,MA Chidambaram Stadium,Chennai,Chennai Super Kings,Lucknow Super Giants,Lucknow Super Giants,field,Lucknow Super Giants,,6,win,MP Stoinis
+1426278,2024,2024-04-24,40,Arun Jaitley Stadium,Delhi,Delhi Capitals,Gujarat Titans,Gujarat Titans,field,Delhi Capitals,4,,win,RR Pant
+1426279,2024,2024-04-25,41,"Rajiv Gandhi International Stadium, Uppal",Hyderabad,Royal Challengers Bengaluru,Sunrisers Hyderabad,Royal Challengers Bengaluru,bat,Royal Challengers Bengaluru,35,,win,RM Patidar
+1426280,2024,2024-04-26,42,"Eden Gardens, Kolkata",Kolkata,Kolkata Knight Riders,Punjab Kings,Punjab Kings,field,Punjab Kings,,8,win,JM Bairstow
+1426281,2024,2024-04-27,43,Arun Jaitley Stadium,Delhi,Delhi Capitals,Mumbai Indians,Mumbai Indians,field,Delhi Capitals,10,,win,J Fraser-McGurk
+1426282,2024,2024-04-27,44,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Lucknow,Lucknow Super Giants,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,,7,win,SV Samson
+1426283,2024,2024-04-28,45,"Narendra Modi Stadium, Ahmedabad",Ahmedabad,Gujarat Titans,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,Royal Challengers Bengaluru,,9,win,WG Jacks
+1426284,2024,2024-04-28,46,MA Chidambaram Stadium,Chennai,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Chennai Super Kings,78,,win,RD Gaikwad
+1426285,2024,2024-04-29,47,"Eden Gardens, Kolkata",Kolkata,Delhi Capitals,Kolkata Knight Riders,Delhi Capitals,bat,Kolkata Knight Riders,,7,win,CV Varun
+1426286,2024,2024-04-30,48,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Lucknow,Mumbai Indians,Lucknow Super Giants,Lucknow Super Giants,field,Lucknow Super Giants,,4,win,MP Stoinis
+1426287,2024,2024-05-01,49,MA Chidambaram Stadium,Chennai,Chennai Super Kings,Punjab Kings,Punjab Kings,field,Punjab Kings,,7,win,Harpreet Brar
+1426288,2024,2024-05-02,50,"Rajiv Gandhi International Stadium, Uppal",Hyderabad,Sunrisers Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,1,,win,B Kumar
+1426289,2024,2024-05-03,51,"Wankhede Stadium, Mumbai",Mumbai,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,field,Kolkata Knight Riders,24,,win,VR Iyer
+1426290,2024,2024-05-04,52,"M Chinnaswamy Stadium, Bengaluru",Bengaluru,Gujarat Titans,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,Royal Challengers Bengaluru,,4,win,Mohammed Siraj
+1426291,2024,2024-05-05,53,"Himachal Pradesh Cricket Association Stadium, Dharamsala",Dharamsala,Chennai Super Kings,Punjab Kings,Punjab Kings,field,Chennai Super Kings,28,,win,RA Jadeja
+1426292,2024,2024-05-05,54,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Lucknow,Kolkata Knight Riders,Lucknow Super Giants,Lucknow Super Giants,field,Kolkata Knight Riders,98,,win,SP Narine
+1426293,2024,2024-05-06,55,"Wankhede Stadium, Mumbai",Mumbai,Sunrisers Hyderabad,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,,7,win,SA Yadav
+1426294,2024,2024-05-07,56,Arun Jaitley Stadium,Delhi,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,field,Delhi Capitals,20,,win,Kuldeep Yadav
+1426295,2024,2024-05-08,57,"Rajiv Gandhi International Stadium, Uppal",Hyderabad,Lucknow Super Giants,Sunrisers Hyderabad,Lucknow Super Giants,bat,Sunrisers Hyderabad,,10,win,TM Head
+1426296,2024,2024-05-09,58,"Himachal Pradesh Cricket Association Stadium, Dharamsala",Dharamsala,Royal Challengers Bengaluru,Punjab Kings,Punjab Kings,field,Royal Challengers Bengaluru,60,,win,V Kohli
+1426297,2024,2024-05-10,59,"Narendra Modi Stadium, Ahmedabad",Ahmedabad,Gujarat Titans,Chennai Super Kings,Chennai Super Kings,field,Gujarat Titans,35,,win,Shubman Gill
+1426298,2024,2024-05-11,60,"Eden Gardens, Kolkata",Kolkata,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,field,Kolkata Knight Riders,18,,win,CV Varun
+1426299,2024,2024-05-12,61,MA Chidambaram Stadium,Chennai,Rajasthan Royals,Chennai Super Kings,Rajasthan Royals,bat,Chennai Super Kings,,5,win,Simarjeet Singh
+1426300,2024,2024-05-12,62,"M Chinnaswamy Stadium, Bengaluru",Bengaluru,Royal Challengers Bengaluru,Delhi Capitals,Delhi Capitals,field,Royal Challengers Bengaluru,47,,win,C Green
+1426302,2024,2024-05-14,64,Arun Jaitley Stadium,Delhi,Delhi Capitals,Lucknow Super Giants,Lucknow Super Giants,field,Delhi Capitals,19,,win,I Sharma
+1426303,2024,2024-05-15,65,"Barsapara Cricket Stadium, Guwahati",Guwahati,Rajasthan Royals,Punjab Kings,Rajasthan Royals,bat,Punjab Kings,,5,win,SM Curran
+1426305,2024,2024-05-17,67,"Wankhede Stadium, Mumbai",Mumbai,Lucknow Super Giants,Mumbai Indians,Mumbai Indians,field,Lucknow Super Giants,18,,win,N Pooran
+1426306,2024,2024-05-18,68,"M Chinnaswamy Stadium, Bengaluru",Bengaluru,Royal Challengers Bengaluru,Chennai Super Kings,Chennai Super Kings,field,Royal Challengers Bengaluru,27,,win,F du Plessis
+1426307,2024,2024-05-19,69,"Rajiv Gandhi International Stadium, Uppal",Hyderabad,Punjab Kings,Sunrisers Hyderabad,Punjab Kings,bat,Sunrisers Hyderabad,,4,win,Abhishek Sharma
+1426309,2024,2024-05-21,,"Narendra Modi Stadium, Ahmedabad",Ahmedabad,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,bat,Kolkata Knight Riders,,8,win,MA Starc
+1426310,2024,2024-05-22,,"Narendra Modi Stadium, Ahmedabad",Ahmedabad,Royal Challengers Bengaluru,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,,4,win,R Ashwin
+1426311,2024,2024-05-24,,MA Chidambaram Stadium,Chennai,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,field,Sunrisers Hyderabad,36,,win,Shahbaz Ahmed
+1426312,2024,2024-05-26,,MA Chidambaram Stadium,Chennai,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,bat,Kolkata Knight Riders,,8,win,MA Starc
+1473438,2025,2025-03-22,1,"Eden Gardens, Kolkata",Kolkata,Kolkata Knight Riders,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,Royal Challengers Bengaluru,,7,win,KH Pandya
+1473439,2025,2025-03-23,2,"Rajiv Gandhi International Stadium, Uppal",Hyderabad,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,field,Sunrisers Hyderabad,44,,win,Ishan Kishan
+1473440,2025,2025-03-23,3,MA Chidambaram Stadium,Chennai,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,field,Chennai Super Kings,,4,win,Noor Ahmad
+1473441,2025,2025-03-24,4,"Andhra Cricket Association-Visakhapatnam District Cricket Association Stadium, Visakhapatnam",Visakhapatnam,Lucknow Super Giants,Delhi Capitals,Delhi Capitals,field,Delhi Capitals,,1,win,Ashutosh Sharma
+1473442,2025,2025-03-25,5,"Narendra Modi Stadium, Ahmedabad",Ahmedabad,Punjab Kings,Gujarat Titans,Gujarat Titans,field,Punjab Kings,11,,win,SS Iyer
+1473443,2025,2025-03-26,6,"Barsapara Cricket Stadium, Guwahati",Guwahati,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,,8,win,Q de Kock
+1473444,2025,2025-03-27,7,"Rajiv Gandhi International Stadium, Uppal",Hyderabad,Sunrisers Hyderabad,Lucknow Super Giants,Lucknow Super Giants,field,Lucknow Super Giants,,5,win,SN Thakur
+1473445,2025,2025-03-28,8,MA Chidambaram Stadium,Chennai,Royal Challengers Bengaluru,Chennai Super Kings,Chennai Super Kings,field,Royal Challengers Bengaluru,50,,win,RM Patidar
+1473446,2025,2025-03-29,9,"Narendra Modi Stadium, Ahmedabad",Ahmedabad,Gujarat Titans,Mumbai Indians,Mumbai Indians,field,Gujarat Titans,36,,win,M Prasidh Krishna
+1473447,2025,2025-03-30,10,"Andhra Cricket Association-Visakhapatnam District Cricket Association Stadium, Visakhapatnam",Visakhapatnam,Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,bat,Delhi Capitals,,7,win,MA Starc
+1473448,2025,2025-03-30,11,"Barsapara Cricket Stadium, Guwahati",Guwahati,Rajasthan Royals,Chennai Super Kings,Chennai Super Kings,field,Rajasthan Royals,6,,win,N Rana
+1473449,2025,2025-03-31,12,"Wankhede Stadium, Mumbai",Mumbai,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,,8,win,Ashwani Kumar
+1473450,2025,2025-04-01,13,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Lucknow,Lucknow Super Giants,Punjab Kings,Punjab Kings,field,Punjab Kings,,8,win,P Simran Singh
+1473451,2025,2025-04-02,14,"M Chinnaswamy Stadium, Bengaluru",Bengaluru,Royal Challengers Bengaluru,Gujarat Titans,Gujarat Titans,field,Gujarat Titans,,8,win,Mohammed Siraj
+1473452,2025,2025-04-03,15,"Eden Gardens, Kolkata",Kolkata,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Kolkata Knight Riders,80,,win,VG Arora
+1473453,2025,2025-04-04,16,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Lucknow,Lucknow Super Giants,Mumbai Indians,Mumbai Indians,field,Lucknow Super Giants,12,,win,DS Rathi
+1473454,2025,2025-04-05,17,MA Chidambaram Stadium,Chennai,Delhi Capitals,Chennai Super Kings,Delhi Capitals,bat,Delhi Capitals,25,,win,KL Rahul
+1473455,2025,2025-04-05,18,"Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",Mohali,Rajasthan Royals,Punjab Kings,Punjab Kings,field,Rajasthan Royals,50,,win,JC Archer
+1473457,2025,2025-04-06,19,"Rajiv Gandhi International Stadium, Uppal",Hyderabad,Sunrisers Hyderabad,Gujarat Titans,Gujarat Titans,field,Gujarat Titans,,7,win,Mohammed Siraj
+1473458,2025,2025-04-07,20,"Wankhede Stadium, Mumbai",Mumbai,Royal Challengers Bengaluru,Mumbai Indians,Mumbai Indians,field,Royal Challengers Bengaluru,12,,win,RM Patidar
+1473456,2025,2025-04-08,21,"Eden Gardens, Kolkata",Kolkata,Lucknow Super Giants,Kolkata Knight Riders,Kolkata Knight Riders,field,Lucknow Super Giants,4,,win,N Pooran
+1473459,2025,2025-04-08,22,"Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",Mohali,Punjab Kings,Chennai Super Kings,Punjab Kings,bat,Punjab Kings,18,,win,Priyansh Arya
+1473460,2025,2025-04-09,23,"Narendra Modi Stadium, Ahmedabad",Ahmedabad,Gujarat Titans,Rajasthan Royals,Rajasthan Royals,field,Gujarat Titans,58,,win,B Sai Sudharsan
+1473461,2025,2025-04-10,24,"M Chinnaswamy Stadium, Bengaluru",Bengaluru,Royal Challengers Bengaluru,Delhi Capitals,Delhi Capitals,field,Delhi Capitals,,6,win,KL Rahul
+1473462,2025,2025-04-11,25,MA Chidambaram Stadium,Chennai,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,,8,win,SP Narine
+1473463,2025,2025-04-12,26,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Lucknow,Gujarat Titans,Lucknow Super Giants,Lucknow Super Giants,field,Lucknow Super Giants,,6,win,AK Markram
+1473464,2025,2025-04-12,27,"Rajiv Gandhi International Stadium, Uppal",Hyderabad,Punjab Kings,Sunrisers Hyderabad,Punjab Kings,bat,Sunrisers Hyderabad,,8,win,Abhishek Sharma
+1473465,2025,2025-04-13,28,"Sawai Mansingh Stadium, Jaipur",Jaipur,Rajasthan Royals,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,Royal Challengers Bengaluru,,9,win,PD Salt
+1473466,2025,2025-04-13,29,Arun Jaitley Stadium,Delhi,Mumbai Indians,Delhi Capitals,Delhi Capitals,field,Mumbai Indians,12,,win,KV Sharma
+1473467,2025,2025-04-14,30,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Lucknow,Lucknow Super Giants,Chennai Super Kings,Chennai Super Kings,field,Chennai Super Kings,,5,win,MS Dhoni
+1473468,2025,2025-04-15,31,"Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",Mohali,Punjab Kings,Kolkata Knight Riders,Punjab Kings,bat,Punjab Kings,16,,win,YS Chahal
+1473469,2025,2025-04-16,32,Arun Jaitley Stadium,Delhi,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,field,Delhi Capitals,,,tie,MA Starc
+1473470,2025,2025-04-17,33,"Wankhede Stadium, Mumbai",Mumbai,Sunrisers Hyderabad,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,,4,win,WG Jacks
+1473471,2025,2025-04-18,34,"M Chinnaswamy Stadium, Bengaluru",Bengaluru,Royal Challengers Bengaluru,Punjab Kings,Punjab Kings,field,Punjab Kings,,5,win,TH David
+1473472,2025,2025-04-19,35,"Narendra Modi Stadium, Ahmedabad",Ahmedabad,Delhi Capitals,Gujarat Titans,Gujarat Titans,field,Gujarat Titans,,7,win,JC Buttler
+1473473,2025,2025-04-19,36,"Sawai Mansingh Stadium, Jaipur",Jaipur,Lucknow Super Giants,Rajasthan Royals,Lucknow Super Giants,bat,Lucknow Super Giants,2,,win,Avesh Khan
+1473474,2025,2025-04-20,37,"Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",Mohali,Punjab Kings,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,Royal Challengers Bengaluru,,7,win,V Kohli
+1473475,2025,2025-04-20,38,"Wankhede Stadium, Mumbai",Mumbai,Chennai Super Kings,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,,9,win,RG Sharma
+1473476,2025,2025-04-21,39,"Eden Gardens, Kolkata",Kolkata,Gujarat Titans,Kolkata Knight Riders,Kolkata Knight Riders,field,Gujarat Titans,39,,win,Shubman Gill
+1473477,2025,2025-04-22,40,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Lucknow,Lucknow Super Giants,Delhi Capitals,Delhi Capitals,field,Delhi Capitals,,8,win,Mukesh Kumar
+1473478,2025,2025-04-23,41,"Rajiv Gandhi International Stadium, Uppal",Hyderabad,Sunrisers Hyderabad,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,,7,win,TA Boult
+1473479,2025,2025-04-24,42,"M Chinnaswamy Stadium, Bengaluru",Bengaluru,Royal Challengers Bengaluru,Rajasthan Royals,Rajasthan Royals,field,Royal Challengers Bengaluru,11,,win,JR Hazlewood
+1473480,2025,2025-04-25,43,MA Chidambaram Stadium,Chennai,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Sunrisers Hyderabad,,5,win,HV Patel
+1473481,2025,2025-04-26,44,"Eden Gardens, Kolkata",Kolkata,Punjab Kings,Kolkata Knight Riders,Punjab Kings,bat,,,,no result,
+1473482,2025,2025-04-27,45,"Wankhede Stadium, Mumbai",Mumbai,Mumbai Indians,Lucknow Super Giants,Lucknow Super Giants,field,Mumbai Indians,54,,win,WG Jacks
+1473483,2025,2025-04-27,46,Arun Jaitley Stadium,Delhi,Delhi Capitals,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,Royal Challengers Bengaluru,,6,win,KH Pandya
+1473484,2025,2025-04-28,47,"Sawai Mansingh Stadium, Jaipur",Jaipur,Gujarat Titans,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,,8,win,V Suryavanshi
+1473485,2025,2025-04-29,48,Arun Jaitley Stadium,Delhi,Kolkata Knight Riders,Delhi Capitals,Delhi Capitals,field,Kolkata Knight Riders,14,,win,SP Narine
+1473486,2025,2025-04-30,49,MA Chidambaram Stadium,Chennai,Chennai Super Kings,Punjab Kings,Punjab Kings,field,Punjab Kings,,4,win,SS Iyer
+1473487,2025,2025-05-01,50,"Sawai Mansingh Stadium, Jaipur",Jaipur,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,field,Mumbai Indians,100,,win,RD Rickelton
+1473488,2025,2025-05-02,51,"Narendra Modi Stadium, Ahmedabad",Ahmedabad,Gujarat Titans,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Gujarat Titans,38,,win,M Prasidh Krishna
+1473489,2025,2025-05-03,52,"M Chinnaswamy Stadium, Bengaluru",Bengaluru,Royal Challengers Bengaluru,Chennai Super Kings,Chennai Super Kings,field,Royal Challengers Bengaluru,2,,win,R Shepherd
+1473490,2025,2025-05-04,53,"Eden Gardens, Kolkata",Kolkata,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders,bat,Kolkata Knight Riders,1,,win,AD Russell
+1473491,2025,2025-05-04,54,"Himachal Pradesh Cricket Association Stadium, Dharamsala",Dharamsala,Punjab Kings,Lucknow Super Giants,Lucknow Super Giants,field,Punjab Kings,37,,win,P Simran Singh
+1473492,2025,2025-05-05,55,"Rajiv Gandhi International Stadium, Uppal",Hyderabad,Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,,,,no result,
+1473493,2025,2025-05-06,56,"Wankhede Stadium, Mumbai",Mumbai,Mumbai Indians,Gujarat Titans,Gujarat Titans,field,Gujarat Titans,,3,win,Shubman Gill
+1473494,2025,2025-05-07,57,"Eden Gardens, Kolkata",Kolkata,Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,bat,Chennai Super Kings,,2,win,Noor Ahmad
+1473495,2025,2025-05-08,58,"Himachal Pradesh Cricket Association Stadium, Dharamsala",Dharamsala,Punjab Kings,Delhi Capitals,Punjab Kings,bat,,,,no result,
+1473497,2025,2025-05-18,59,"Sawai Mansingh Stadium, Jaipur",Jaipur,Punjab Kings,Rajasthan Royals,Punjab Kings,bat,Punjab Kings,10,,win,Harpreet Brar
+1473498,2025,2025-05-18,60,Arun Jaitley Stadium,Delhi,Delhi Capitals,Gujarat Titans,Gujarat Titans,field,Gujarat Titans,,10,win,B Sai Sudharsan
+1473499,2025,2025-05-19,61,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Lucknow,Lucknow Super Giants,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Sunrisers Hyderabad,,6,win,Abhishek Sharma
+1473500,2025,2025-05-20,62,Arun Jaitley Stadium,Delhi,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,,6,win,Akash Madhwal
+1473501,2025,2025-05-21,63,"Wankhede Stadium, Mumbai",Mumbai,Mumbai Indians,Delhi Capitals,Delhi Capitals,field,Mumbai Indians,59,,win,SA Yadav
+1473502,2025,2025-05-22,64,"Narendra Modi Stadium, Ahmedabad",Ahmedabad,Lucknow Super Giants,Gujarat Titans,Gujarat Titans,field,Lucknow Super Giants,33,,win,MR Marsh
+1473503,2025,2025-05-23,65,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Lucknow,Sunrisers Hyderabad,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,Sunrisers Hyderabad,42,,win,Ishan Kishan
+1485779,2025,2025-05-24,66,"Sawai Mansingh Stadium, Jaipur",Jaipur,Punjab Kings,Delhi Capitals,Delhi Capitals,field,Delhi Capitals,,6,win,Sameer Rizvi
+1473504,2025,2025-05-25,67,"Narendra Modi Stadium, Ahmedabad",Ahmedabad,Chennai Super Kings,Gujarat Titans,Chennai Super Kings,bat,Chennai Super Kings,83,,win,D Brevis
+1473505,2025,2025-05-25,68,Arun Jaitley Stadium,Delhi,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,110,,win,H Klaasen
+1473506,2025,2025-05-26,69,"Sawai Mansingh Stadium, Jaipur",Jaipur,Mumbai Indians,Punjab Kings,Punjab Kings,field,Punjab Kings,,7,win,JP Inglis
+1473507,2025,2025-05-27,70,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Lucknow,Lucknow Super Giants,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,Royal Challengers Bengaluru,,6,win,JM Sharma
+1473508,2025,2025-05-29,,"Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",New Chandigarh,Punjab Kings,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,Royal Challengers Bengaluru,,8,win,Suyash Sharma
+1473509,2025,2025-05-30,,"Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",New Chandigarh,Mumbai Indians,Gujarat Titans,Mumbai Indians,bat,Mumbai Indians,20,,win,RG Sharma
+1473510,2025,2025-06-01,,"Narendra Modi Stadium, Ahmedabad",Ahmedabad,Mumbai Indians,Punjab Kings,Punjab Kings,field,Punjab Kings,,5,win,SS Iyer
+1473511,2025,2025-06-03,,"Narendra Modi Stadium, Ahmedabad",Ahmedabad,Royal Challengers Bengaluru,Punjab Kings,Punjab Kings,field,Royal Challengers Bengaluru,6,,win,KH Pandya
+1527674,2026,2026-03-28,1,"M Chinnaswamy Stadium, Bengaluru",Bengaluru,Sunrisers Hyderabad,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,Royal Challengers Bengaluru,,6,win,JA Duffy
+1527675,2026,2026-03-29,2,"Wankhede Stadium, Mumbai",Mumbai,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,,6,win,SN Thakur
+1527676,2026,2026-03-30,3,"Barsapara Cricket Stadium, Guwahati",Guwahati,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,,8,win,N Burger
+1527677,2026,2026-03-31,4,"Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",New Chandigarh,Gujarat Titans,Punjab Kings,Punjab Kings,field,Punjab Kings,,3,win,C Connolly
+1527678,2026,2026-04-01,5,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Lucknow,Lucknow Super Giants,Delhi Capitals,Delhi Capitals,field,Delhi Capitals,,6,win,Sameer Rizvi
+1527679,2026,2026-04-02,6,"Eden Gardens, Kolkata",Kolkata,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,field,Sunrisers Hyderabad,65,,win,Nithish Kumar Reddy
+1527680,2026,2026-04-03,7,MA Chidambaram Stadium,Chennai,Chennai Super Kings,Punjab Kings,Punjab Kings,field,Punjab Kings,,5,win,Priyansh Arya
+1527681,2026,2026-04-04,8,Arun Jaitley Stadium,Delhi,Mumbai Indians,Delhi Capitals,Delhi Capitals,field,Delhi Capitals,,6,win,Sameer Rizvi
+1527682,2026,2026-04-04,9,"Narendra Modi Stadium, Ahmedabad",Ahmedabad,Rajasthan Royals,Gujarat Titans,Rajasthan Royals,bat,Rajasthan Royals,6,,win,Ravi Bishnoi
+1527683,2026,2026-04-05,10,"Rajiv Gandhi International Stadium, Uppal",Hyderabad,Sunrisers Hyderabad,Lucknow Super Giants,Lucknow Super Giants,field,Lucknow Super Giants,,5,win,Mohammed Shami
+1527684,2026,2026-04-05,11,"M Chinnaswamy Stadium, Bengaluru",Bengaluru,Royal Challengers Bengaluru,Chennai Super Kings,Chennai Super Kings,field,Royal Challengers Bengaluru,43,,win,TH David
+1527685,2026,2026-04-06,12,"Eden Gardens, Kolkata",Kolkata,Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,bat,,,,no result,
+1527686,2026,2026-04-07,13,"Barsapara Cricket Stadium, Guwahati",Guwahati,Rajasthan Royals,Mumbai Indians,Mumbai Indians,field,Rajasthan Royals,27,,win,YBK Jaiswal
+1527687,2026,2026-04-08,14,Arun Jaitley Stadium,Delhi,Gujarat Titans,Delhi Capitals,Delhi Capitals,field,Gujarat Titans,1,,win,Rashid Khan
+1527688,2026,2026-04-09,15,"Eden Gardens, Kolkata",Kolkata,Kolkata Knight Riders,Lucknow Super Giants,Lucknow Super Giants,field,Lucknow Super Giants,,3,win,MD Choudhary
+1527689,2026,2026-04-10,16,"Barsapara Cricket Stadium, Guwahati",Guwahati,Royal Challengers Bengaluru,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,,6,win,V Suryavanshi
+1527690,2026,2026-04-11,17,"Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",New Chandigarh,Sunrisers Hyderabad,Punjab Kings,Punjab Kings,field,Punjab Kings,,6,win,SS Iyer
+1527691,2026,2026-04-11,18,MA Chidambaram Stadium,Chennai,Chennai Super Kings,Delhi Capitals,Delhi Capitals,field,Chennai Super Kings,23,,win,SV Samson
+1527692,2026,2026-04-12,19,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Lucknow,Lucknow Super Giants,Gujarat Titans,Gujarat Titans,field,Gujarat Titans,,7,win,M Prasidh Krishna
+1527693,2026,2026-04-12,20,"Wankhede Stadium, Mumbai",Mumbai,Royal Challengers Bengaluru,Mumbai Indians,Mumbai Indians,field,Royal Challengers Bengaluru,18,,win,PD Salt
+1529264,2026,2026-04-13,21,"Rajiv Gandhi International Stadium, Uppal",Hyderabad,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,field,Sunrisers Hyderabad,57,,win,PP Hinge
+1529265,2026,2026-04-14,22,MA Chidambaram Stadium,Chennai,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,Chennai Super Kings,32,,win,Noor Ahmad
+1529266,2026,2026-04-15,23,"M Chinnaswamy Stadium, Bengaluru",Bengaluru,Lucknow Super Giants,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,Royal Challengers Bengaluru,,5,win,JR Hazlewood
+1529267,2026,2026-04-16,24,"Wankhede Stadium, Mumbai",Mumbai,Mumbai Indians,Punjab Kings,Punjab Kings,field,Punjab Kings,,7,win,Arshdeep Singh
+1529268,2026,2026-04-17,25,"Narendra Modi Stadium, Ahmedabad",Ahmedabad,Kolkata Knight Riders,Gujarat Titans,Kolkata Knight Riders,bat,Gujarat Titans,,5,win,Shubman Gill
+1529269,2026,2026-04-18,26,"M Chinnaswamy Stadium, Bengaluru",Bengaluru,Royal Challengers Bengaluru,Delhi Capitals,Delhi Capitals,field,Delhi Capitals,,6,win,T Stubbs
+1529270,2026,2026-04-18,27,"Rajiv Gandhi International Stadium, Uppal",Hyderabad,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,field,Sunrisers Hyderabad,10,,win,E Malinga
+1529271,2026,2026-04-19,28,"Eden Gardens, Kolkata",Kolkata,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,bat,Kolkata Knight Riders,,4,win,CV Varun
+1529272,2026,2026-04-19,29,"Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",New Chandigarh,Punjab Kings,Lucknow Super Giants,Lucknow Super Giants,field,Punjab Kings,54,,win,Priyansh Arya
+1529273,2026,2026-04-20,30,"Narendra Modi Stadium, Ahmedabad",Ahmedabad,Mumbai Indians,Gujarat Titans,Gujarat Titans,field,Mumbai Indians,99,,win,Tilak Varma
+1529274,2026,2026-04-21,31,"Rajiv Gandhi International Stadium, Uppal",Hyderabad,Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,field,Sunrisers Hyderabad,47,,win,Abhishek Sharma
+1529275,2026,2026-04-22,32,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Lucknow,Rajasthan Royals,Lucknow Super Giants,Lucknow Super Giants,field,Rajasthan Royals,40,,win,RA Jadeja
+1529276,2026,2026-04-23,33,"Wankhede Stadium, Mumbai",Mumbai,Chennai Super Kings,Mumbai Indians,Mumbai Indians,field,Chennai Super Kings,103,,win,SV Samson
+1529277,2026,2026-04-24,34,"M Chinnaswamy Stadium, Bengaluru",Bengaluru,Gujarat Titans,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,Royal Challengers Bengaluru,,5,win,V Kohli
+1529278,2026,2026-04-25,35,Arun Jaitley Stadium,Delhi,Delhi Capitals,Punjab Kings,Delhi Capitals,bat,Punjab Kings,,6,win,KL Rahul
+1529279,2026,2026-04-25,36,"Sawai Mansingh Stadium, Jaipur",Jaipur,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Sunrisers Hyderabad,,5,win,Ishan Kishan
+1529280,2026,2026-04-26,37,MA Chidambaram Stadium,Chennai,Chennai Super Kings,Gujarat Titans,Gujarat Titans,field,Gujarat Titans,,8,win,K Rabada
+1529281,2026,2026-04-26,38,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Lucknow,Kolkata Knight Riders,Lucknow Super Giants,Lucknow Super Giants,field,Kolkata Knight Riders,,,tie,RK Singh
+1529282,2026,2026-04-27,39,Arun Jaitley Stadium,Delhi,Delhi Capitals,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,Royal Challengers Bengaluru,,9,win,JR Hazlewood
+1529283,2026,2026-04-28,40,"Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",New Chandigarh,Punjab Kings,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,,6,win,D Ferreira
+1529284,2026,2026-04-29,41,"Wankhede Stadium, Mumbai",Mumbai,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,bat,Sunrisers Hyderabad,,6,win,H Klaasen
+1529285,2026,2026-04-30,42,"Narendra Modi Stadium, Ahmedabad",Ahmedabad,Royal Challengers Bengaluru,Gujarat Titans,Gujarat Titans,field,Gujarat Titans,,4,win,JO Holder
+1529286,2026,2026-05-01,43,"Sawai Mansingh Stadium, Jaipur",Jaipur,Rajasthan Royals,Delhi Capitals,Rajasthan Royals,bat,Delhi Capitals,,7,win,KL Rahul
+1529287,2026,2026-05-02,44,MA Chidambaram Stadium,Chennai,Mumbai Indians,Chennai Super Kings,Mumbai Indians,bat,Chennai Super Kings,,8,win,RD Gaikwad
+1529288,2026,2026-05-03,45,"Rajiv Gandhi International Stadium, Uppal",Hyderabad,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,bat,Kolkata Knight Riders,,7,win,CV Varun
+1529289,2026,2026-05-03,46,"Narendra Modi Stadium, Ahmedabad",Ahmedabad,Punjab Kings,Gujarat Titans,Gujarat Titans,field,Gujarat Titans,,4,win,JO Holder
+1529290,2026,2026-05-04,47,"Wankhede Stadium, Mumbai",Mumbai,Lucknow Super Giants,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,,6,win,RD Rickelton
+1529291,2026,2026-05-05,48,Arun Jaitley Stadium,Delhi,Delhi Capitals,Chennai Super Kings,Delhi Capitals,bat,Chennai Super Kings,,8,win,SV Samson
+1529292,2026,2026-05-06,49,"Rajiv Gandhi International Stadium, Uppal",Hyderabad,Sunrisers Hyderabad,Punjab Kings,Punjab Kings,field,Sunrisers Hyderabad,33,,win,PJ Cummins
+1529293,2026,2026-05-07,50,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Lucknow,Lucknow Super Giants,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,Lucknow Super Giants,9,,win,MR Marsh
+1529294,2026,2026-05-08,51,Arun Jaitley Stadium,Delhi,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,,8,win,FH Allen
+1529295,2026,2026-05-09,52,"Sawai Mansingh Stadium, Jaipur",Jaipur,Gujarat Titans,Rajasthan Royals,Rajasthan Royals,field,Gujarat Titans,77,,win,Rashid Khan
+1529296,2026,2026-05-10,53,MA Chidambaram Stadium,Chennai,Lucknow Super Giants,Chennai Super Kings,Chennai Super Kings,field,Chennai Super Kings,,5,win,J Overton
+1529297,2026,2026-05-10,54,"Shaheed Veer Narayan Singh International Stadium, Raipur",Raipur,Mumbai Indians,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,Royal Challengers Bengaluru,,2,win,B Kumar
+1529298,2026,2026-05-11,55,"Himachal Pradesh Cricket Association Stadium, Dharamsala",Dharamsala,Punjab Kings,Delhi Capitals,Delhi Capitals,field,Delhi Capitals,,3,win,M Tiwari
+1529299,2026,2026-05-12,56,"Narendra Modi Stadium, Ahmedabad",Ahmedabad,Gujarat Titans,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Gujarat Titans,82,,win,K Rabada
+1529300,2026,2026-05-13,57,"Shaheed Veer Narayan Singh International Stadium, Raipur",Raipur,Kolkata Knight Riders,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,Royal Challengers Bengaluru,,6,win,V Kohli
+1529301,2026,2026-05-14,58,"Himachal Pradesh Cricket Association Stadium, Dharamsala",Dharamsala,Punjab Kings,Mumbai Indians,Mumbai Indians,field,Mumbai Indians,,6,win,Tilak Varma
+1529302,2026,2026-05-15,59,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Lucknow,Chennai Super Kings,Lucknow Super Giants,Lucknow Super Giants,field,Lucknow Super Giants,,7,win,MR Marsh
+1529303,2026,2026-05-16,60,"Eden Gardens, Kolkata",Kolkata,Kolkata Knight Riders,Gujarat Titans,Gujarat Titans,field,Kolkata Knight Riders,29,,win,SP Narine
+1529304,2026,2026-05-17,61,"Himachal Pradesh Cricket Association Stadium, Dharamsala",Dharamsala,Royal Challengers Bengaluru,Punjab Kings,Punjab Kings,field,Royal Challengers Bengaluru,23,,win,VR Iyer
+1529305,2026,2026-05-17,62,Arun Jaitley Stadium,Delhi,Rajasthan Royals,Delhi Capitals,Delhi Capitals,field,Delhi Capitals,,5,win,MA Starc
+1529306,2026,2026-05-18,63,MA Chidambaram Stadium,Chennai,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,bat,Sunrisers Hyderabad,,5,win,Ishan Kishan
+1529307,2026,2026-05-19,64,"Sawai Mansingh Stadium, Jaipur",Jaipur,Lucknow Super Giants,Rajasthan Royals,Rajasthan Royals,field,Rajasthan Royals,,7,win,V Suryavanshi
+1529308,2026,2026-05-20,65,"Eden Gardens, Kolkata",Kolkata,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,field,Kolkata Knight Riders,,4,win,MK Pandey
+1529309,2026,2026-05-21,66,"Narendra Modi Stadium, Ahmedabad",Ahmedabad,Gujarat Titans,Chennai Super Kings,Chennai Super Kings,field,Gujarat Titans,89,,win,Mohammed Siraj
+1529310,2026,2026-05-22,67,"Rajiv Gandhi International Stadium, Uppal",Hyderabad,Sunrisers Hyderabad,Royal Challengers Bengaluru,Sunrisers Hyderabad,bat,Sunrisers Hyderabad,55,,win,Ishan Kishan
+1529311,2026,2026-05-23,68,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Lucknow,Lucknow Super Giants,Punjab Kings,Punjab Kings,field,Punjab Kings,,7,win,SS Iyer
+1529312,2026,2026-05-24,69,"Wankhede Stadium, Mumbai",Mumbai,Rajasthan Royals,Mumbai Indians,Mumbai Indians,field,Rajasthan Royals,30,,win,JC Archer
+1529313,2026,2026-05-24,70,"Eden Gardens, Kolkata",Kolkata,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,field,Delhi Capitals,40,,win,Kuldeep Yadav
+1535462,2026,2026-05-26,,"Himachal Pradesh Cricket Association Stadium, Dharamsala",Dharamsala,Royal Challengers Bengaluru,Gujarat Titans,Gujarat Titans,field,Royal Challengers Bengaluru,92,,win,RM Patidar
+1535463,2026,2026-05-27,,"Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",New Chandigarh,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,Rajasthan Royals,47,,win,V Suryavanshi
+1535464,2026,2026-05-29,,"Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",New Chandigarh,Rajasthan Royals,Gujarat Titans,Rajasthan Royals,bat,Gujarat Titans,,7,win,Shubman Gill
+1535465,2026,2026-05-31,,"Narendra Modi Stadium, Ahmedabad",Ahmedabad,Gujarat Titans,Royal Challengers Bengaluru,Royal Challengers Bengaluru,field,Royal Challengers Bengaluru,,5,win,V Kohli

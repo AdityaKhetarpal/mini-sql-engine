@@ -1,0 +1,67 @@
+name: Tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.11", "3.12", "3.13", "3.14"]
+        os: [ubuntu-latest]
+        include:
+          - { os: windows-latest, python: "3.13" }
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python }}
+      - run: pip install -e '.[dev]'
+      - run: pytest
+
+  many-random-queries:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - run: pip install -e '.[dev]'
+      - run: pytest -k random_queries
+        env:
+          RANDOM_QUERIES: "40000"
+
+  lint-and-package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - run: pip install -e '.[dev]' build
+      - run: ruff check .
+      - run: ruff format --check .
+      - run: mypy
+      - name: Install the built package without anything else, and run a query
+        run: |
+          python -m build --wheel
+          python -m venv /tmp/clean
+          /tmp/clean/bin/pip install -q dist/*.whl
+          /tmp/clean/bin/minisql --data data "SELECT season, count(*) AS matches FROM matches GROUP BY season"
+
+  website:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: npm ci --prefix site
+      - run: npm run build --prefix site
+      - run: npm install --no-save --prefix site playwright && npx --prefix site playwright install --with-deps chromium
+      - name: Run queries on the built site in a real browser
+        run: node site/check.mjs

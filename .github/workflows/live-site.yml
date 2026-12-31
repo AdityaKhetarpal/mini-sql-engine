@@ -1,0 +1,25 @@
+name: Live site
+
+# Uses the public site the way a visitor would. Runs every Monday, or by hand after a deployment.
+on:
+  schedule:
+    - cron: "30 3 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    env:
+      SITE: https://mini-sql-engine-ak.vercel.app/
+    steps:
+      - uses: actions/checkout@v7
+      - run: npm install --no-save --prefix site playwright && npx --prefix site playwright install --with-deps chromium
+      - name: Download sizes
+        run: |
+          for path in "" app.js data/deliveries.csv python/pyodide.asm.wasm python/python_stdlib.zip python/pyodide.asm.mjs; do
+            curl -sf -o /dev/null -H 'Accept-Encoding: br, gzip' -w "%{size_download} bytes, %{http_code}, %{time_total}s  /$path\n" "$SITE$path"
+          done
+      - run: node site/check.mjs "$SITE"

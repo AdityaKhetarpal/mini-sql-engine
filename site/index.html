@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mini SQL Engine: SQL over CSV files, from scratch in Python</title>
+<meta name="description" content="A SQL engine written from scratch in plain Python. Run queries on three IPL seasons in your browser, see every step, and check 100 answers against DuckDB.">
+<meta property="og:title" content="Mini SQL Engine">
+<meta property="og:description" content="A SQL engine written from scratch in plain Python. It gives the same answers as DuckDB on 100 queries.">
+<meta property="og:url" content="https://mini-sql-engine-ak.vercel.app">
+<link rel="canonical" href="https://mini-sql-engine-ak.vercel.app">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/schibsted-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="top">
+  <a class="name" href="/"><img src="/favicon.svg" alt="" width="26" height="26">Mini SQL Engine</a>
+  <nav><a href="#checks">100 checks</a><a href="https://github.com/AdityaKhetarpal/mini-sql-engine">GitHub</a></nav>
+</header>
+
+<main>
+<section class="intro">
+  <h1>A SQL engine written from scratch in Python</h1>
+  <p>It reads your query, plans it and runs it over CSV files, with its own joins, grouping and
+  sorting. There is no database behind it. The answers match DuckDB, a professional one, on 100
+  queries.</p>
+</section>
+
+<section aria-labelledby="try">
+  <h2 id="try">Ask about three IPL seasons</h2>
+  <form id="query">
+    <label for="example">Start from a question</label>
+    <select id="example"><option value="">Your own query</option><!--options--></select>
+    <label for="sql">SQL</label>
+    <textarea id="sql" rows="8" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off"><!--sql--></textarea>
+    <div class="go">
+      <button type="submit" class="button" id="run">Run the query</button>
+      <p id="status" role="status"></p>
+    </div>
+    <details>
+      <summary>The three tables and their columns</summary>
+      <div class="schema"><!--schema--></div>
+    </details>
+  </form>
+  <div id="result"><!--result--></div>
+</section>
+
+<section aria-labelledby="checks">
+  <h2 id="checks">100 queries, checked against DuckDB</h2>
+  <p class="lead">DuckDB’s answers were saved beforehand. The button runs all 100 queries here, in your
+  browser, and compares every value. Pick a number to open that query above.</p>
+  <div class="go">
+    <button type="button" class="button" id="check-all">Run all 100 checks</button>
+    <p id="check-status" role="status"></p>
+  </div>
+  <div id="grid"><!--grid--></div>
+</section>
+
+<section aria-labelledby="how">
+  <h2 id="how">What happens to a query</h2>
+  <ol class="stages">
+    <li><h3>Read</h3><p>The text is cut into words and symbols, then built into a tree, so that
+    <code>a + b * c</code> multiplies first.</p></li>
+    <li><h3>Check</h3><p>Every name is looked up in the CSV files and every part gets a type. A wrong
+    name is reported with its place in the query and the closest match.</p></li>
+    <li><h3>Plan</h3><p>Filters move down to the table they are about, and columns nobody needs are
+    dropped, so later steps have less to do.</p></li>
+    <li><h3>Run</h3><p>Each step asks the one below for a row at a time. Joins and groups use
+    dictionaries, so a match is found without searching the whole table.</p></li>
+  </ol>
+</section>
+
+<section aria-labelledby="limits">
+  <h2 id="limits">What it is not</h2>
+  <div class="prose">
+    <p>It is for learning how databases work, and does not replace one. DuckDB was about 6 times
+    faster on the same 100 queries. This engine keeps its tables in memory, only reads data, and
+    stores decimals as ordinary floats, so <code>0.1 + 0.2 = 0.3</code> is false.</p>
+    <p>The 100 queries are not the only test. Each change also has to give DuckDB’s answers to
+    thousands of random queries. Those found a rounding mistake that the 100 had missed. The
+    <a href="https://github.com/AdityaKhetarpal/mini-sql-engine#readme">README</a> lists every known
+    difference.</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p>Built by <a href="https://adityakhetarpal.vercel.app">Aditya Khetarpal</a>.
+  <a href="https://github.com/AdityaKhetarpal/mini-sql-engine">Code on GitHub</a>, MIT licence. Match data
+  by <a href="https://cricsheet.org">Cricsheet</a>, under the
+  <a href="https://opendatacommons.org/licenses/by/1-0/">ODC Attribution License</a>.</p>
+</footer>
+<script type="application/json" id="questions"><!--questions--></script>
+<script type="module" src="/app.js"></script>
+</body>
+</html>

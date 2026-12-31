@@ -1,0 +1,13 @@
+{
+  "name": "mini-sql-engine-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/schibsted-grotesk": "6.0.2",
+    "@fontsource-variable/spline-sans-mono": "6.0.2",
+    "pyodide": "314.0.8"
+  }
+}
